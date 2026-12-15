@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.2.58",
+    "date": "2026-12-15",
+    "notes": "Fixes: no join prompts for declined or cancelled meetings, Slack huddles are no longer named after a calendar meeting, and better sign-in reliability, including a rare sign-out after your Mac wakes from sleep."
+  },
+  {
     "version": "0.2.57",
     "date": "2026-12-07",
     "notes": "Continue recording: press Record on a note that already has a recording and it now reads Continue, adding a new session to the same note instead of opening a new one; the transcript carries on after the earlier one and the summary covers the whole meeting. To start a separate meeting, create a new note first. Notes now always open in the full window, at launch and when a meeting starts; the small always-on-top notepad has been removed. Transcript reliability: cleaning up overlapping speech no longer removes a whole speaker turn, and if a stretch of a live recording was never transcribed the note now tells you instead of losing it silently. Attendees who used to appear as a login handle now show their proper name in the transcript. Summaries and the notes you type now reach BuildFactory on the web reliably. Mac: the Dock icon no longer disappears after a meeting prompt, which could leave a full-screen Notes window with no way to minimise or close it. Plus fixes for several errors reported from the field."
