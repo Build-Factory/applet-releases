@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.2.59",
+    "date": "2026-12-23",
+    "notes": "More accurate speaker names in transcripts: each speaker's lines stay separate after a call, and names follow who actually spoke rather than who was on the invite. Also: declined meetings no longer show in the Notes calendar list, and a reminder to add attendees when a recording has none."
+  },
+  {
     "version": "0.2.58",
     "date": "2026-12-15",
     "notes": "Fixes: no join prompts for declined or cancelled meetings, Slack huddles are no longer named after a calendar meeting, and better sign-in reliability, including a rare sign-out after your Mac wakes from sleep."
